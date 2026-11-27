@@ -68,3 +68,4 @@ class TestCRUDProductos(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+# Verificación adicional ejecutada en flujo CI/CD
